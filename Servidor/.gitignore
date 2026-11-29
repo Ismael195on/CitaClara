@@ -1,32 +1,55 @@
-### IntelliJ IDEA ###
+# ===== Gradle =====
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ===== Kotlin =====
+.kotlin/
+*.class
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.ipr
+*.iws
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
 
-### Kotlin ###
-.kotlin
+# ===== Archivos locales y secretos =====
+local.properties
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.p12
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+# Configuración con credenciales (descomenta si la usas)
+# src/main/resources/application-local.conf
+# src/main/resources/application-local.yaml
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# ===== Datos y logs del servidor =====
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+uploads/
 
-### VS Code ###
-.vscode/
+# ===== Empaquetado / distribución =====
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+*.fat.jar
 
-### Mac OS ###
+# ===== Docker (si lo usas) =====
+.docker/
+
+# ===== Sistema operativo =====
 .DS_Store
+Thumbs.db
+desktop.ini
