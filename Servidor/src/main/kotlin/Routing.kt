@@ -16,7 +16,7 @@ import java.security.SecureRandom
 
 fun Application.configureRouting() {
 
-    // Inicializamos las tablas de base de datos al arrancar el servidor
+    // Inicializamos las tablas de base de datos al arrancar el servidor 
     try {
         UserDAO.initDatabase()
     } catch (e: Exception) {
