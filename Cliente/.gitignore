@@ -1,15 +1,45 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# ===== Gradle =====
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== Kotlin =====
+.kotlin/
+
+# ===== Archivos locales (SDK, claves) =====
 local.properties
+keystore.properties
+secrets.properties
+
+# ===== Firma de la app =====
+*.jks
+*.keystore
+
+# ===== Android Studio / IntelliJ =====
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== Salida de compilación =====
+*.apk
+*.aab
+*.ap_
+*.dex
+bin/
+gen/
+out/
+release/
+
+# ===== Logs =====
+*.log
+
+# ===== Google Services (puede contener claves de API) =====
+# Descomenta si no quieres subirlo
+# google-services.json
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+desktop.ini
